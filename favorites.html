@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amanuel Legese Aligaz - Favorites</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      
+      
+
+      overflow-x: hidden;
+    }
+
+    .favorites-container {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 20px;
+    }
+
+    .favorites-container h1 {
+      text-align: center;
+      font-size: 2.8em;
+      color: #2a5298;
+      margin-bottom: 10px;
+    }
+
+    .favorites-container h2 {
+      text-align: center;
+      font-size: 1.5em;
+      color: #555;
+      margin-bottom: 40px;
+    }
+
+    .favorite-section {
+      background-size: cover;
+      background-position: center;
+      padding: 30px;
+      margin-bottom: 30px;
+      border-radius: 12px;
+      color: white;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 400px;
+      overflow-wrap: break-word;
+    }
+
+    .favorite-section h3 {
+      font-size: 1.8em;
+      margin-bottom: 15px;
+    }
+
+    .favorite-section p {
+      font-size: 1.2em;
+      margin-bottom: 15px;
+    }
+
+    .favorite-section ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    .favorite-section ul li {
+      font-size: 1.1em;
+      margin-bottom: 8px;
+    }
+
+    .quote {
+      font-style: italic;
+      font-size: 1.1em;
+      color: #444;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .food-bg {
+      background-image: url("image/img10.jpg");
+    }
+
+    .movie-bg {
+      background-image: url("image/img11.jpg");
+    }
+
+    .music-bg {
+      background-image: url("image/img12.jpg");
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #19202b;
+      color: white;
+      margin-top: 40px;
+    }
+
+    @media screen and (max-width: 768px) {
+      .favorite-section {
+        padding: 20px;
+        min-height: auto;
+        font-size: 1em;
+      }
+
+      .favorite-section h3 {
+        font-size: 1.5em;
+      }
+
+      .favorite-section p,
+      .favorite-section ul li {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">AL</div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="favorites.html" class="active">Favorites</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="favorites-container">
+    <h1>My Favorites</h1>
+    <h2>Things that inspire, energize, and connect me</h2>
+
+    <div class="favorite-section food-bg">
+      <h3>Ethiopian Traditional Foods</h3>
+      <p>I love Ethiopian traditional foods—they're not just delicious, they're part of my heritage and identity.</p>
+      <ul>
+        <li>Injera with various wots</li>
+        <li>Kitfo (traditional minced raw beef)</li>
+        <li>Tibs (sautéed meat)</li>
+        <li>Doro Wat (chicken stew)</li>
+        <li>Shiro (chickpea stew)</li>
+      </ul>
+    </div>
+
+    <div class="favorite-section movie-bg">
+      <h3>Favorite Movies & Series</h3>
+      <p>I enjoy action-packed franchises and drama series that explore survival, loyalty, and resilience.</p>
+      <ul>
+        <li><strong>Fast and Furious Series</strong> – High-octane action, family values, and incredible stunts</li>
+        <li><strong>The Walking Dead</strong> – Survival, humanity, and thrilling storytelling</li>
+      </ul>
+      <p><em>"These shows represent resilience, loyalty, and never giving up—values I deeply respect."</em></p>
+    </div>
+
+    <div class="favorite-section music-bg">
+      <h3>Music That Moves Me</h3>
+      <p>I have a deep connection to Ethiopian music, especially Tigreda songs that speak to my soul.</p>
+      <ul>
+       <li><strong>Tilahun Gessesse</strong> – Timeless and powerful voice of Ethiopia</li>
+       <li><strong>Teddy Afro</strong> – Celebrates Ethiopian culture and unity</li>
+      </ul>
+      <p><em>"Whether it’s modern beats or classic melodies, Ethiopian music is my constant companion."</em></p>
+    </div>
+
+    <div class="quote">
+      "Food feeds the body, movies feed the imagination, and music feeds the soul."
+    </div>
+  </div>
+</body>
+</html>

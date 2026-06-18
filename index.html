@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Amanuel Legese Aligaz - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      touch-action: manipulation;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #19202b;
+    }
+
+    .navbar {
+      background-color: #2a5298;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: bold;
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-menu li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .nav-menu li a.active {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+      border-radius: 15px;
+      margin: 30px auto;
+      max-width: 900px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+
+    .hero p {
+      font-size: 1.3em;
+      margin-top: 15px;
+    }
+
+    .welcome-section {
+      background: white;
+      padding: 40px;
+      margin: 30px auto;
+      max-width: 900px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .circle-img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-top: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .quick-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin: 30px auto;
+      max-width: 900px;
+    }
+
+    .quick-link-card {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 30px;
+      text-align: center;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .quick-link-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #2a5298;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">AL</div>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="favorites.html">Favorites</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome to My World!</h1>
+    <p>I'm <strong>Amanuel Legese Aligaz</strong></p>
+    <p>University Student | Creative Soul | Life Enthusiast</p>
+  </div>
+
+  <div class="welcome-section">
+    <h2>Hello and Welcome! 👋</h2>
+    <p>
+      Thanks for visiting my personal space on the web! I'm Amanuel, a university student who loves life, 
+      culture, and creativity. This website is a reflection of who I am, what I love, and what makes me tick.
+    </p>
+    <p>
+      From the rich traditions of Ethiopian culture to modern entertainment, from spiritual growth to fun activities, 
+      you'll find a piece of my journey here. Feel free to explore and get to know me better!
+    </p>
+    <img src="image/img1.jpg" alt="Amanuel's Welcome Image" class="circle-img">
+  </div>
+
+  <div class="quick-links">
+    <div class="quick-link-card" onclick="location.href='about.html'">
+      <h3>📖 About Me</h3>
+      <p>Learn about my background and goals</p>
+    </div>
+    <div class="quick-link-card" onclick="location.href='favorites.html'">
+      <h3>⭐ Favorites</h3>
+      <p>Discover what I love</p>
+    </div>
+    <div class="quick-link-card" onclick="location.href='hobbies.html'">
+      <h3>🎮 Hobbies</h3>
+      <p>See how I spend my time</p>
+    </div>
+    <div class="quick-link-card" onclick="location.href='feedback.html'">
+      <h3>💬 Feedback</h3>
+      <p>Share your thoughts</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2024 Amanuel Legese Aligaz. All Rights Reserved.</p>
+    <p>Made with ❤️ and creativity</p>
+  </footer>
+
+  <script>
+    const hour = new Date().getHours();
+    let greeting;
+    if (hour < 12) greeting = "Good Morning! ☀️";
+    else if (hour < 18) greeting = "Good Afternoon! 🌤️";
+    else greeting = "Good Evening! 🌙";
+    console.log(greeting + " Welcome to Amanuel's website!");
+  </script>
+</body>
+</html>

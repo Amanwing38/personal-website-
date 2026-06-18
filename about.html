@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amanuel Legese Aligaz - About Me</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Global mobile fix */
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;   /* prevents sideways shrinking */
+      font-family: Arial, sans-serif;
+      background:#19202b;
+    }
+
+    .timeline-container {
+      position: relative;
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 20px;
+    }
+
+    .timeline-line {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      width: 6px;
+      height: 100%;
+      background-color: #19202b;
+    }
+
+    .timeline-block {
+      position: relative;
+      width: 45%;
+      padding: 30px;
+      margin: 40px 0;
+      border-radius: 10px;
+      color: white;
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .timeline-block h3 {
+      font-size: 1.8em;
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+    }
+
+    .timeline-block p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    }
+
+    .left {
+      left: 0;
+    }
+
+    .right {
+      left: 55%;
+    }
+
+    /* Background images */
+    .edu-bg {
+      background-image: url("image/img2.jpg");
+    }
+
+    .personality-bg {
+      background-image: url("image/img3.jpg");
+    }
+
+    .goals-bg {
+      background-image: url("image/img4.jpg");
+    }
+
+    .philosophy-bg {
+      background-image: url("image/img5.jpg");
+    }
+
+    /* Mobile fix for timeline */
+    @media screen and (max-width: 768px) {
+      .timeline-block {
+        width: 100%;
+        left: 0 !important;
+        margin: 20px 0;
+      }
+
+      .timeline-line {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">AL</div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About Me</a></li>
+        <li><a href="favorites.html">Favorites</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="timeline-container">
+    <div class="timeline-line"></div>
+
+    <div class="timeline-block left edu-bg">
+      <h3>Education Background</h3>
+      <p>
+        I'm currently in university, actively pursuing my dreams and expanding my knowledge. Education is not just about grades for me – it's about growth, discovery, and building a foundation for a meaningful future.
+      </p>
+    </div>
+
+    <div class="timeline-block right personality-bg">
+      <h3>Personality</h3>
+      <p>
+        I'm a creative thinker who loves to see the world from different perspectives. I'm passionate about my culture and heritage, especially through tradition. I'm also spiritual and grounded, finding balance between modern life and timeless values.
+      </p>
+    </div>
+
+    <div class="timeline-block left goals-bg">
+      <h3>My Goals</h3>
+      <p>
+        Short-term: Excel in my university studies and develop my skills in technology and creativity.<br />
+        Long-term: Make a positive impact in my community, preserve and promote my rich culture, and live a fulfilling life that honors my faith and values.
+      </p>
+    </div>
+
+    <div class="timeline-block right philosophy-bg">
+      <h3>Life Philosophy</h3>
+      <p>
+        Enjoy life, stay true to your roots, and never stop learning. Faith, family, and culture are the pillars that keep me strong.
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2024 Amanuel Legese Aligaz. All Rights Reserved.</p>
+    <p>Made with ❤️ and creativity</p>
+  </footer>
+</body>
+</html>
